@@ -1,0 +1,80 @@
+.papers-page { display: grid; gap: 20px; min-height: calc(100vh - 160px); padding: 24px 32px 48px; }
+.papers-overview { margin-inline: auto; max-width: 1280px; width: 100%; }
+.papers-overview-workspace { display: grid; gap: 20px; min-width: 0; }
+.papers-page-head { align-items: flex-start; display: flex; gap: 16px; justify-content: space-between; }
+.papers-page-head .ant-typography { margin-bottom: 8px; }
+.papers-private-tag { align-items: center; display: inline-flex; gap: 4px; }
+.papers-list { display: grid; gap: 8px; }
+.papers-overview-summary { align-items: center; color: #667085; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; }
+.papers-overview-summary strong { color: #1d2939; font-size: 16px; }
+.papers-overview-current { align-items: center; background: #f8fbff; border: 1px solid #d6e4ff; border-radius: 8px; display: flex; gap: 24px; justify-content: space-between; padding: 16px 20px; }
+.papers-overview-current-copy { display: grid; gap: 4px; min-width: 0; }
+.papers-overview-current .ant-typography { margin: 0; }
+.papers-overview-eyebrow { color: #1677ff; font-size: 13px; font-weight: 600; }
+.papers-list-item { align-items: center; background: #fff; border: 1px solid var(--color-border, #e5e7eb); border-radius: 8px; display: flex; gap: 12px; padding: 12px 16px; text-align: left; width: 100%; }
+.papers-list-item:hover { border-color: #91caff; }
+.papers-list-item-copy { display: grid; flex: 1; gap: 2px; min-width: 0; }
+.papers-list-item-copy .ant-typography { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.papers-list-item-title { font-weight: 600; }
+.papers-list-item-status { align-items: flex-end; display: grid; flex-shrink: 0; gap: 4px; }
+.papers-section-heading { align-items: center; display: flex; gap: 12px; justify-content: space-between; }
+.papers-overview-recent { min-width: 0; }
+.papers-library-toolbar { align-items: center; background: var(--color-bg, #fff); border: 1px solid var(--color-border, #e5e7eb); border-radius: 8px; display: flex; gap: 12px; justify-content: space-between; min-width: 0; padding: 12px 16px; }
+.papers-detail-status { align-items: center; display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-start; }
+.papers-content-nav { border-bottom: 1px solid var(--color-border, #e5e7eb); display: flex; gap: 4px; max-width: 1080px; padding-bottom: 8px; }
+.papers-detail-main-content { display: grid; gap: 16px; max-width: 1080px; outline: none; }
+.papers-detail-next { align-items: flex-start; background: var(--color-bg, #fff); border: 1px solid var(--color-border, #e5e7eb); border-radius: 8px; display: flex; flex-direction: column; gap: 12px; justify-content: space-between; min-width: 0; padding: 12px 16px; }
+.papers-upload-support { align-items: center; background: var(--color-bg, #fff); border: 1px solid var(--color-border, #e5e7eb); border-radius: 8px; display: flex; gap: 12px; justify-content: space-between; min-width: 0; padding: 12px 16px; }
+.papers-method-summary { background: var(--color-bg, #fff); border: 1px solid var(--color-border, #e5e7eb); border-radius: 8px; max-width: 860px; min-width: 0; padding: 12px 16px; }
+.papers-method-title .ant-typography { margin-bottom: 8px; }
+.papers-method-background-task { max-width: 860px; }
+.papers-method-background-task .ant-skeleton { margin-top: 20px; }
+.papers-upload-form { display: grid; gap: 4px; max-width: 760px; }
+.papers-upload-heading { max-width: 860px; }
+.papers-method-dimension { max-width: 860px; }
+.paper-method-interpretation, .paper-method-evidence-list { border-top: 1px solid var(--color-border, #e5e7eb); display: grid; gap: 8px; margin-top: 16px; padding-top: 16px; }
+.papers-direction-control { max-width: 760px; width: 100%; }
+.papers-pre-read { max-width: 760px; }
+.papers-pre-read section + section { border-top: 1px solid var(--color-border, #e5e7eb); margin-top: 12px; padding-top: 12px; }
+.papers-panorama, .papers-research-chain { max-width: 1080px; }
+.papers-panorama-overview { display: grid; gap: 0; }
+.papers-panorama-item { border-top: 1px solid var(--color-border, #e5e7eb); display: grid; gap: 8px; padding: 12px 0; }
+.papers-panorama-item-heading { align-items: center; display: flex; justify-content: space-between; }
+.papers-panorama-item:first-child { border-top: 0; padding-top: 0; }
+.papers-panorama-item .ant-typography { margin-bottom: 0; }
+.papers-research-chain ol { display: grid; gap: 12px; margin: 0; padding-left: 24px; }
+.papers-research-chain li { align-items: center; display: flex; flex-wrap: wrap; gap: 8px; }
+.papers-management-disclosure { display: grid; gap: 12px; }
+.papers-management-content { display: grid; gap: 16px; }
+.papers-file-information dl { display: grid; gap: 8px 16px; grid-template-columns: max-content minmax(0, 1fr); margin: 0; }
+.papers-file-information dd { margin: 0; overflow-wrap: anywhere; }
+.papers-paper-controls { align-items: center; display: flex; flex-wrap: wrap; gap: 12px; max-width: 1080px; }
+.papers-paper-controls > .ant-select { min-width: 140px; }
+.paper-fragment-page { max-width: 860px; }
+.paper-fragment-original { overflow-wrap: anywhere; white-space: pre-wrap; }
+.paper-note-save { margin-top: 12px; }
+.paper-note-list { display: grid; gap: 12px; margin-top: 16px; }
+.paper-note-list > article { border-top: 1px solid var(--color-border, #e5e7eb); padding-top: 12px; }
+.paper-help { display: inline-block; position: relative; }
+.paper-help-trigger { color: #1677ff; padding-inline: 4px; }
+.paper-help-content { background: var(--color-bg); border: 1px solid var(--color-border, #e5e7eb); border-radius: 8px; box-shadow: 0 8px 16px rgb(15 23 42 / 12%); left: 0; max-width: 280px; padding: 8px 12px; position: absolute; top: calc(100% + 4px); width: max-content; z-index: 20; }
+.paper-help-content .ant-typography { margin-bottom: 0; }
+.paper-study-guide { max-width: 760px; }
+.paper-study-guide .ant-steps-item-description { max-width: none; }
+.paper-study-guide-dismiss { margin-top: 16px; }
+.papers-privacy-notice { font-size: 13px; margin-top: 4px; }
+.paper-workspace-header { align-items: flex-start; display: flex; gap: 16px; justify-content: space-between; max-width: 1080px; }
+.paper-workspace-header-copy { min-width: 0; }
+.paper-workspace-header .ant-typography { margin-bottom: 8px; }
+.paper-workspace-kicker { color: #1677ff; font-size: 13px; font-weight: 600; }
+.paper-workspace-meta { color: #667085; }
+.paper-workspace-meta span { align-items: center; display: inline-flex; gap: 4px; }
+.paper-workspace-drawer .ant-drawer-body { overflow-wrap: anywhere; }
+.paper-evidence-content { display: grid; gap: 16px; }
+.paper-evidence-layer { border-top: 1px solid var(--color-border, #e5e7eb); padding-top: 16px; }
+.paper-evidence-layer .ant-typography { margin-bottom: 8px; }
+.paper-evidence-original { overflow-wrap: anywhere; white-space: pre-wrap; }
+.paper-evidence-translation { background: #f7fbff; border: 1px solid #d6e4ff; border-radius: 8px; padding: 12px; }
+.paper-evidence-interpretation { background: #fafafa; border: 1px solid var(--color-border, #e5e7eb); border-radius: 8px; padding: 12px; }
+@media (max-width: 720px) { .papers-page { padding-inline: 20px; } .papers-overview-current { align-items: flex-start; flex-direction: column; gap: 12px; } .papers-list-item { align-items: flex-start; flex-wrap: wrap; } .papers-list-item-copy { flex-basis: calc(100% - 32px); } .papers-list-item-status { align-items: flex-start; } }
+@media (max-width: 520px) { .papers-page { padding-inline: 16px; } .papers-page-head { align-items: stretch; flex-direction: column; } .papers-mobile-stack { align-items: stretch; flex-direction: column; } .papers-page-head .ant-btn { align-self: flex-start; } .papers-overview-current .ant-btn { width: 100%; } .papers-list-item > .ant-btn { width: 100%; } .paper-workspace-header { align-items: stretch; flex-direction: column; } .papers-paper-controls { align-items: stretch; flex-direction: column; } .papers-paper-controls > .ant-select, .papers-paper-controls > .ant-space-compact { width: 100%; } .papers-file-information dl { grid-template-columns: 1fr; } .paper-workspace-drawer-root .ant-drawer-content-wrapper { left: 0 !important; max-width: 100vw !important; right: 0 !important; transform: translateX(0) !important; width: 100vw !important; } .paper-workspace-drawer .ant-drawer-header { align-items: flex-start; } }

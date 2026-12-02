@@ -1,0 +1,5 @@
+@import '../features/knowledge/styles/dashboard-core.css';
+@import '../features/knowledge/styles/knowledge-workspace.css';
+@import '../features/knowledge/styles/knowledge-assets.css';
+
+.dashboard-evaluation-summary { padding: 16px; overflow-wrap: anywhere; }

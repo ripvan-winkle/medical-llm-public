@@ -1,0 +1,265 @@
+/*  Application shell and shared layout  */
+html {
+    margin: 0;
+    min-width: 320px;
+    width: 100%;
+    height: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans)
+}
+
+/* Global scrollbar: hidden by default, visible on hover/scroll */
+.app-shell * {
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent
+}
+.app-shell *:hover {
+    scrollbar-color: rgba(0, 0, 0, 0.15) transparent
+}
+.app-shell *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px
+}
+.app-shell *::-webkit-scrollbar-track {
+    background: transparent
+}
+.app-shell *::-webkit-scrollbar-thumb {
+    background: transparent;
+    border-radius: 3px;
+    transition: background 0.15s ease
+}
+.app-shell *:hover::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.15)
+}
+.app-shell *::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.3)
+}
+.app-shell {
+    min-height: 100vh;
+    height: 100vh;
+    background: var(--color-bg)
+}
+.app-main-layout {
+    min-height: 100vh;
+    margin-left: var(--app-sider-width);
+    transition: margin-left 0.2s ease
+}
+.app-shell-collapsed .app-main-layout {
+    margin-left: var(--app-sider-collapsed-width)
+}
+.app-sider {
+    position: fixed !important;
+    inset: 0 auto 0 0;
+    z-index: 20;
+    height: 100vh;
+    background: #fbfdff !important;
+    border-right: 1px solid var(--color-border-blue);
+    box-shadow: none
+}
+.app-logo {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 16px;
+    color: var(--color-text);
+    font-weight: 700;
+    letter-spacing: 0;
+    white-space: nowrap
+}
+.app-logo-mark {
+    width: 30px;
+    height: 30px;
+    flex: 0 0 30px;
+    border: 1px solid var(--color-primary-border);
+    border-radius: var(--radius-md);
+    display: grid;
+    place-items: center;
+    background: var(--color-primary-soft);
+    color: var(--color-primary)
+}
+.app-sider-footer {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: 16px
+}
+.app-collapse-button {
+    height: 34px;
+    color: #475569;
+    border: 1px solid transparent
+}
+.app-collapse-button:hover {
+    color: var(--color-primary) !important;
+    background: var(--color-primary-soft) !important;
+    border-color: var(--color-primary-border)
+}
+.app-shell-collapsed .app-sider-footer {
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center
+}
+.app-shell-collapsed .app-collapse-button {
+    width: 34px;
+    padding: 0;
+    display: grid;
+    place-items: center
+}
+.app-shell-collapsed .app-header {
+    left: var(--app-sider-collapsed-width)
+}
+.app-user-trigger:hover {
+    background: var(--color-primary-soft) !important
+}
+.app-user-card {
+    width: 248px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 4px 2px
+}
+.app-content-inner {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column
+}
+.app-content-inner > :first-child {
+    flex: 1 0 auto
+}
+.app-content::-webkit-scrollbar {
+    width: 0;
+    height: 0
+}
+.hidden-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none
+}
+.hidden-scrollbar::-webkit-scrollbar {
+    width: 0;
+    height: 0
+}
+.app-header {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: var(--app-sider-width);
+    z-index: 18;
+    height: var(--app-header-height);
+    padding: 0 24px;
+    background: #ffffff;
+    border-bottom: 1px solid var(--color-border);
+    display: grid;
+    align-items: center;
+    justify-content: space-between;
+    transition: left 0.2s ease;
+    grid-template-columns: minmax(180px, auto) minmax(0, 1fr) auto;
+    gap: 16px
+}
+.app-header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0
+}
+.app-main-layout-mobile {
+    margin-left: 0
+}
+.app-header-mobile {
+    left: 0
+}
+.app-mobile-nav-button {
+    width: 38px;
+    height: 38px;
+    display: inline-grid;
+    place-items: center;
+    padding: 0;
+    color: #475569;
+    border-radius: 10px
+}
+.app-mobile-nav-button:hover {
+    color: #1677ff !important;
+    background: #f2f7ff !important
+}
+.app-mobile-nav-drawer .ant-drawer-header {
+    padding: 16px 16px 0;
+    border-bottom: 0
+}
+.app-mobile-nav-drawer .ant-drawer-body {
+    padding: 12px 12px 20px
+}
+.app-mobile-nav-drawer .app-logo {
+    height: auto;
+    padding: 0
+}
+.app-header-center {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+.app-header-right {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 16px
+}
+.app-header-title {
+    color: #1e293b;
+    overflow: hidden;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    transition: color 0.15s ease
+}
+.app-header-title:hover {
+    color: #1677ff
+}
+.app-header-title span {
+    margin: 0 8px;
+    color: #c5cfdd
+}
+.app-header-title strong {
+    color: var(--color-slate-700)
+}
+.app-header-divider {
+    width: 1px;
+    height: 18px;
+    background: #e6edf5
+}
+.app-bell-button {
+    color: var(--color-slate-500)
+}
+.app-user-trigger {
+    height: 34px;
+    padding: 0;
+    border-radius: var(--radius-pill);
+    width: 34px
+}
+.app-user-avatar {
+    color: var(--color-slate-700);
+    background: #eef4fb;
+    border: 1px solid var(--color-primary-border);
+    border-color: #e3ebf5;
+    font-family: var(--font-display);
+    font-size: 12px;
+    font-weight: 700
+}
+.app-content {
+    height: calc(100vh - var(--app-header-height));
+    margin-top: var(--app-header-height);
+    overflow: auto;
+    padding: 0;
+    background: #ffffff;
+    scrollbar-width: none
+}
+.kb-row-highlight > td {
+    background: #f2f7ff !important;
+    transition: background-color 0.3s ease
+}

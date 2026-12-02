@@ -1,0 +1,92 @@
+/*  User management  */
+.user-management-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    width: min(1456px, 100%);
+    min-height: calc(100vh - var(--app-header-height));
+    padding: 40px 48px
+}
+
+/* 表格优先：紧凑头部（去 Dashboard 化） */
+.user-management-page .studio-page-head {
+    align-items: center;
+    margin-bottom: 0;
+    padding-bottom: var(--space-4)
+}
+.user-management-page .studio-page-head h2.ant-typography {
+    margin: 0;
+    color: var(--color-slate-900);
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.35
+}
+.user-management-page .studio-page-head .ant-typography {
+    max-width: 760px;
+    margin: 2px 0 0;
+    color: var(--color-text-muted);
+    font-size: 13px
+}
+
+/* 表格工具条（与 KnowledgePage 一致） */
+.user-management-toolbar-bar {
+    padding: var(--space-4) var(--space-5);
+    border-bottom: 1px solid var(--border-subtle)
+}
+.user-management-filter {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+.user-management-filter > .ant-typography {
+    flex: 0 0 auto;
+    color: var(--color-text-muted);
+    font-size: 12px
+}
+.user-management-toolbar-bar .ant-select .ant-select-selector {
+    border-radius: var(--radius-md) !important
+}
+
+/* 表格外壳（SurfaceCard）内的表格风格 */
+.user-management-card .ant-table {
+    color: #1e293b;
+    font-size: 13px
+}
+/* 隐藏 Ant Design Table 的列宽测量行 */
+.user-management-card .ant-table-measure-row {
+    display: none !important
+}
+.user-management-card .ant-table-thead > tr > th {
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+    background: var(--color-bg-subtle);
+    color: var(--color-text-muted);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase
+}
+.user-management-card .ant-table-tbody > tr > td {
+    padding-top: 16px !important;
+    padding-bottom: 16px !important;
+    border-bottom-color: var(--border-subtle)
+}
+.user-management-card .ant-table-cell .status-tag {
+    margin: 0;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600
+}
+.user-management-card .ant-pagination {
+    padding: var(--space-4) var(--space-5) var(--space-2)
+}
+
+.user-team-filter {
+    width: 160px
+}
+.user-role-filter {
+    width: 144px
+}

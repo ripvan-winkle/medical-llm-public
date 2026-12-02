@@ -1,0 +1,22 @@
+[tool.deptry]
+known_first_party = ["app"]
+
+[tool.mypy]
+follow_imports = "skip"
+ignore_missing_imports = true
+
+[tool.deptry.per_rule_ignores]
+# Ragas and datasets are installed only by requirements-evaluation.txt for the offline CLI.
+DEP001 = ["datasets", "ragas"]
+# Alembic and PyMySQL are used by migrations/runtime configuration outside app/.
+# PyMilvus requires setuptools; the direct pin replaces vulnerable venv defaults.
+DEP002 = ["uvicorn", "python-multipart", "numpy", "PyYAML", "torch", "transformers", "alembic", "pymysql", "ruff", "mypy", "pytest-cov", "pytest-asyncio", "pip-audit", "bandit", "environs", "marshmallow", "setuptools"]
+DEP003 = ["pydantic", "starlette"]
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F"]
+# V3.11 baseline freeze — owner: Dev; E501 debt is removed only when each legacy module changes.
+ignore = ["E501"]

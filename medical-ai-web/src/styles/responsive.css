@@ -1,0 +1,24 @@
+@import '../features/knowledge/styles/workspace-responsive.css';
+
+@media (max-width: 900px) {
+  .studio-page-head h2 { font-size: 30px }
+  .user-management-page { padding: 24px 20px 48px }
+  .studio-page-head { flex-direction: column }
+  .studio-metrics { grid-template-columns: 1fr 1fr; gap: 24px }
+  .studio-metric { border-right: 0 }
+  .dashboard-workspace, .knowledge-workspace { padding: 32px 24px 48px }
+  .dashboard-workspace .studio-page-head, .knowledge-workspace .studio-page-head { align-items: flex-start }
+  .dashboard-workspace .studio-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 0 }
+  .dashboard-workspace .studio-metric:nth-child(2n) { border-right: 0 }
+  .quick-start-steps { grid-template-columns: 1fr }
+}
+@media (max-width: 768px) {
+  .app-main-layout { margin-left: 0 }
+  .app-sider { display: none }
+  .app-header, .app-shell-collapsed .app-header { left: 0; padding: 0 12px }
+  .app-content { padding: 16px }
+  .user-management-toolbar-bar { align-items: stretch; flex-direction: column }
+  .user-management-toolbar-bar > .ant-space { justify-content: space-between }
+  .user-management-filter { align-items: flex-start; flex-direction: column; gap: 4px }
+}
+@media (max-width: 640px) { .app-shell-collapsed .app-main-layout.app-main-layout-mobile { margin-left: 0 } }

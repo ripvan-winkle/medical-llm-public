@@ -1,0 +1,13 @@
+.evidence-review { border: 1px solid var(--border-default); border-radius: 8px; padding: 16px; color: #1f2937; background: #fff; min-width: 0; }
+.evidence-review-header, .evidence-review-item-heading { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.evidence-review-header p, .evidence-review-muted, .evidence-review-reason { color: #64748b; font-size: 13px; margin: 4px 0 0; }
+.evidence-review-error { color: #b42318; }
+.evidence-review-list { list-style: none; margin: 12px 0 0; padding: 0; }
+.evidence-review-item { border-top: 1px solid #e6edf5; padding: 14px 0; overflow-wrap: anywhere; }
+.evidence-review-claim { margin: 8px 0; line-height: 1.5; }
+.evidence-review-sources { list-style: none; padding: 0; margin: 8px 0; }
+.evidence-review-sources .ant-btn { height: auto; white-space: normal; padding: 0; text-align: left; }
+.evidence-review-sources p { margin: 4px 0 0; color: #64748b; font-size: 13px; }
+.evidence-review-actions { margin: 12px 0 0; }
+.evidence-review-actions .ant-select { min-width: 120px; }
+.evidence-review-field { display: grid; gap: 4px; margin-top: 10px; font-size: 13px; color: #475569; }

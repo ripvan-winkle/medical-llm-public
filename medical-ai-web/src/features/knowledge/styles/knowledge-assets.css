@@ -1,0 +1,357 @@
+.knowledge-workspace .studio-table-section .studio-section-title {
+    margin: 0;
+    padding: 16px;
+    border-bottom: 1px solid #f1f5f9
+}
+.knowledge-workspace .studio-table-section .ant-table {
+    color: #1e293b;
+    font-size: 13px
+}
+.knowledge-workspace .studio-table-section .ant-table-thead > tr > th {
+    background: rgba(248, 250, 252, 0.55);
+    color: #64748b;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase
+}
+.knowledge-workspace .studio-table-section .ant-table-tbody > tr > td {
+    border-bottom-color: #f1f5f9
+}
+.quick-start-card {
+    padding: 16px;
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    border-radius: 8px
+}
+.quick-start-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px
+}
+.quick-start-steps article {
+    min-width: 0;
+    padding: 16px;
+    background: #f8fafc;
+    border: 1px solid #edf2f7;
+    border-radius: 8px
+}
+.quick-start-steps strong {
+    display: block;
+    color: #0f172a;
+    font-size: 13px
+}
+.quick-start-steps span {
+    display: block;
+    margin-top: 8px;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5
+}
+.quick-start-examples {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px
+}
+.quick-start-examples button {
+    padding: 8px;
+    color: #1677ff;
+    background: #f2f7ff;
+    border: 1px solid #d9eaff;
+    border-radius: 8px;
+    font-size: 12px;
+    cursor: pointer
+}
+/* -- 第三轮 Dashboard 丰富化 -- */
+.dashboard-workspace .dashboard-block {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-bottom: var(--space-5);
+}
+.dashboard-activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-4);
+    align-items: start;
+    margin-bottom: var(--space-5)
+}
+.dashboard-activity-grid.two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch
+}
+.dashboard-activity-grid.two > .dashboard-block {
+    margin-bottom: 0
+}
+.dashboard-activity-grid.two .dashboard-activity-list-wrap {
+    max-height: 380px;
+    overflow-y: auto
+}
+.dashboard-activity-grid.two .surface-card {
+    height: 100%
+}
+.dashboard-activity-grid.two .surface-card > div {
+    height: 100%;
+    display: flex;
+    flex-direction: column
+}
+.dashboard-activity-grid.two .surface-card .empty-state {
+    flex: 1
+}
+.dashboard-link-btn {
+    color: var(--color-slate-400);
+    background: transparent;
+    border: 0;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    cursor: pointer
+}
+.dashboard-link-btn:hover {
+    color: var(--color-primary)
+}
+.dashboard-activity-hint {
+    padding: var(--space-5);
+    color: var(--color-text-muted);
+    font-size: 13px
+}
+.dashboard-activity-list {
+    margin: 0;
+    padding: 0;
+    list-style: none
+}
+.dashboard-activity-list > li + li {
+    border-top: 1px solid var(--border-subtle)
+}
+.dashboard-activity-list button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: transparent;
+    border: 0;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.15s ease
+}
+.dashboard-activity-list button:hover {
+    background: rgba(248, 250, 252, 0.82)
+}
+.dashboard-activity-list button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: -2px
+}
+.dashboard-activity-icon {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    flex: 0 0 auto;
+    color: var(--color-primary);
+    background: var(--color-bg);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm)
+}
+.dashboard-activity-main {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px
+}
+.dashboard-activity-main strong {
+    overflow: hidden;
+    color: var(--color-slate-700);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.35;
+    text-overflow: ellipsis;
+    white-space: nowrap
+}
+.dashboard-activity-main small {
+    color: var(--color-slate-400);
+    font-family: var(--font-mono);
+    font-size: 12px
+}
+.dashboard-activity-list .ant-tag {
+    margin: 0;
+    flex: 0 0 auto;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-mono);
+    font-size: 12px
+}
+.dashboard-safety {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-warning-soft);
+    border: 1px solid #fde9b6;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card)
+}
+.dashboard-safety-icon {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 auto;
+    color: var(--color-warning);
+    background: #fff4d6;
+    border-radius: var(--radius-md)
+}
+.dashboard-safety-body {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2)
+}
+.dashboard-safety-body strong {
+    color: #7c4a03;
+    font-size: 14px;
+    font-weight: 600
+}
+.dashboard-safety-body p {
+    margin: 0;
+    max-width: 860px;
+    color: var(--color-warning);
+    font-size: 13px;
+    line-height: 1.65
+}
+.dashboard-safety-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    flex-shrink: 0
+}
+.dashboard-safety-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3)
+}
+
+.document-preview-drawer {
+    display: flex;
+    flex-direction: column;
+    gap: 16px
+}
+.document-preview-content {
+    padding: 16px;
+    background: #f8fafc;
+    border: 1px solid #eef2f7;
+    border-radius: 8px;
+    color: #334155;
+    line-height: 1.65;
+    white-space: pre-wrap
+}
+.kb-status-spin {
+    animation: chat-progress 1.2s linear infinite
+}
+
+/* -- 第四轮 知识资产管理页 -- */
+.knowledge-workspace .studio-page-head .ant-space {
+    gap: 8px !important
+}
+.knowledge-workspace .studio-page-head .ant-btn {
+    height: 32px;
+    padding: 0 16px;
+    border-color: var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-flat);
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600
+}
+.knowledge-workspace .studio-page-head .ant-btn-primary {
+    color: #ffffff;
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-primary)
+}
+.knowledge-workspace .studio-page-head .knowledge-refresh-button {
+    color: #334155 !important;
+    opacity: 1
+}
+/* 操作优先：紧凑头部（去 Dashboard 化） */
+.knowledge-workspace .studio-page-head.knowledge-head-compact {
+    margin-bottom: 0;
+    padding-bottom: var(--space-4)
+}
+.knowledge-workspace .studio-page-head.knowledge-head-compact h2.ant-typography {
+    font-size: 20px;
+    font-weight: 600
+}
+.knowledge-workspace .studio-page-head.knowledge-head-compact .ant-typography {
+    margin-top: 2px;
+    font-size: 13px
+}
+.knowledge-doc-toolbar {
+    padding: var(--space-4) var(--space-5);
+    border-bottom: 1px solid var(--border-subtle)
+}
+.knowledge-doc-search {
+    width: 240px
+}
+.knowledge-doc-filter {
+    width: 148px
+}
+.knowledge-doc-toolbar .ant-input-affix-wrapper,
+.knowledge-doc-toolbar .ant-select .ant-select-selector {
+    border-radius: var(--radius-md) !important
+}
+.knowledge-workspace .knowledge-doc-card .ant-table {
+    color: #1e293b;
+    font-size: 13px
+}
+.knowledge-workspace .knowledge-doc-card .ant-table-thead > tr > th {
+    background: var(--color-bg-subtle);
+    color: var(--color-text-muted);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase
+}
+.knowledge-workspace .knowledge-doc-card .ant-table-tbody > tr > td {
+    border-bottom-color: var(--border-subtle)
+}
+.knowledge-workspace .knowledge-doc-card .status-tag {
+    margin: 0;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600
+}
+.knowledge-workspace .knowledge-doc-card .ant-pagination {
+    margin: var(--space-2) var(--space-5) var(--space-2) !important;
+    padding: 0
+}
+.knowledge-safety-note {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: var(--color-primary-soft);
+    border: 1px solid var(--color-primary-border);
+    border-radius: var(--radius-md)
+}
+.knowledge-safety-note-icon {
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    padding-top: 1px;
+    color: var(--color-primary)
+}
+.knowledge-safety-note p {
+    margin: 0;
+    color: var(--color-slate-700);
+    font-size: 13px;
+    line-height: 1.65
+}
+.knowledge-safety-note b {
+    color: var(--color-slate-900);
+    font-weight: 600
+}

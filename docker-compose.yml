@@ -1,0 +1,90 @@
+
+services:
+  mysql:
+    image: mysql:8.0
+    volumes:
+      - mysql_data:/var/lib/mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    ports:
+      - "${MYSQL_BIND_HOST:-127.0.0.1}:${MYSQL_PUBLISHED_PORT:-3306}:3306"
+    networks:
+      - medical-ai-network
+    restart: unless-stopped
+    command: ["--default-authentication-plugin=mysql_native_password", "--sort-buffer-size=16M", "--max-sort-length=2048"]
+
+  redis:
+    image: redis:7.0-alpine
+    volumes:
+      - redis_data:/data
+    ports:
+      - "6379:6379"
+    networks:
+      - medical-ai-network
+    restart: unless-stopped
+
+  milvus:
+    image: milvusdb/milvus:v2.4.0
+    profiles:
+      - local-rag
+    command: ["milvus", "run", "standalone"]
+    volumes:
+      - milvus_data:/var/lib/milvus
+    environment:
+      ETCD_USE_EMBED: "true"
+      MINIO_USE_EMBED: "true"
+      COMMON_STORAGETYPE: "local"  # 关键：指定使用本地存储
+      ETCD_DATA_DIR: "/var/lib/milvus/etcd"  # 明确etcd数据目录
+      MINIO_DATA_DIR: "/var/lib/milvus/minio"  # 明确minio数据目录
+    ports:
+      - "19530:19530"
+      - "9091:9091"
+    networks:
+      - medical-ai-network
+    restart: unless-stopped
+    healthcheck:  # 添加健康检查
+      test: ["CMD", "curl", "-f", "http://localhost:9091/healthz"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  neo4j:
+    image: neo4j:5.26-community
+    profiles:
+      - local-rag
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+    environment:
+      NEO4J_AUTH: "${NEO4J_USERNAME:-neo4j}/${NEO4J_PASSWORD:-replace-with-your-neo4j-password}"
+      NEO4J_server_memory_heap_initial__size: 512m
+      NEO4J_server_memory_heap_max__size: 1G
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    networks:
+      - medical-ai-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://localhost:7474 || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+volumes:
+  mysql_data:
+    name: ${MYSQL_DATA_VOLUME:-${COMPOSE_PROJECT_NAME}_mysql_data}
+  redis_data:
+  milvus_data:
+  neo4j_data:
+  neo4j_logs:
+
+networks:
+  medical-ai-network:
+    name: medical-ai-network
+    driver: bridge

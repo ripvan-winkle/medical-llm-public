@@ -1,0 +1,50 @@
+fastapi==0.141.1
+uvicorn[standard]==0.30.6
+sqlalchemy==2.0.35
+pymysql==1.1.1
+alembic==1.13.3
+pyjwt[crypto]==2.15.0
+python-multipart==0.0.32
+python-dotenv==1.2.2
+pydantic-settings==2.15.0
+bcrypt==5.0.0
+
+# LangChain生态
+langchain-core==1.5.4
+langchain-text-splitters==1.1.2
+
+# 数据库客户端
+pymilvus==2.5.5
+# PyMilvus accepts older setuptools releases with known vulnerabilities.
+setuptools==84.2.1
+environs==9.5.0
+marshmallow==3.26.2
+redis==5.2.0
+neo4j==5.28.4
+
+# AI模型相关
+# 无直接 import，仅为 sentence-transformers 钉版（复现性），升级需连动评估基线
+transformers==5.15.0
+tokenizers==0.22.2
+# 无直接 import，仅为 sentence-transformers 钉版（复现性），升级需连动评估基线
+torch==2.13.0
+sentence-transformers==5.7.0
+dashscope==1.21.0
+openai==2.54.0
+httpx==0.28.1
+rank-bm25==0.2.2
+jieba==0.42.1
+
+# 工具
+numpy==1.26.4
+pypdf==6.21.4
+defusedxml==0.7.1
+PyYAML==6.0.3
+
+# V3.11 backend quality gates
+ruff==0.12.0
+mypy==1.16.1
+pytest-cov==7.1.0
+pytest-asyncio==1.4.0
+pip-audit==2.9.0
+bandit==1.8.3
